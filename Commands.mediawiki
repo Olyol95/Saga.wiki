@@ -1,0 +1,18 @@
+{| class="wikitable"
+!colspan="6"|Settlement commands
+|-
+!Command
+!Parameters
+!Description
+!Permission
+|-
+|command1
+|<nowiki>[param1] <param2></nowiki>
+|Description 1.
+|saga.settlements.command1
+|-
+|command2
+|<nowiki>[param1] <param2></nowiki>
+|Description 2.
+|saga.settlements.command2
+|}
