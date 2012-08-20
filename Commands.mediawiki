@@ -1,18 +1,397 @@
-{| class="wikitable"
-!colspan="6"|Settlement commands
+Angle brackets <nowiki><param></nowiki> represent required parameters and square brackets <nowiki>[param]</nowiki> represent optional parameters. Certain commands accept flags, which consist of a - sign and a letter. Commands can be applied to other settlements and factions by having settlement_name or faction_name as an optional first parameter. Editing other settlements and factions is only possible when the player has administration mode enabled.
+
+==Help commands==
+{| width="90%" class="wikitable"
 |-
 !Command
 !Parameters
 !Description
-!Permission
 |-
-|command1
-|<nowiki>[param1] <param2></nowiki>
-|Description 1.
-|saga.settlements.command1
+|ehelp
+|<nowiki>[page]</nowiki>
+|Display economy help.
 |-
-|command2
-|<nowiki>[param1] <param2></nowiki>
-|Description 2.
-|saga.settlements.command2
+|fhelp
+|<nowiki>[page]</nowiki>
+|Display faction help.
+|-
+|phelp
+|<nowiki>[page]</nowiki>
+|Display player help.
+|-
+|shelp
+|<nowiki>[page]</nowiki>
+|Display settlement help.
+|}
+
+==Player commands==
+{| width="90%" class="wikitable"
+|-
+!Command
+!Parameters
+!Description
+|-
+|grdisable
+|<nowiki></nowiki>
+|Disable guardian rune.
+|-
+|grenable
+|<nowiki></nowiki>
+|Enable guardian rune.
+|-
+|stats
+|<nowiki>[page]</nowiki>
+|Shows player stats.
+|}
+
+==Settlement commands==
+{| width="90%" class="wikitable"
+|-
+!Command
+!Parameters
+!Description
+|-
+|sabandon
+|<nowiki></nowiki>
+|Abandon the chunk of land. Delete the settlement if no land is left.
+|-
+|saccept
+|<nowiki><settlement_name></nowiki>
+|Accept a settlement join invitation.
+|-
+|sclaim
+|<nowiki>[settlement_name]</nowiki>
+|Claim the chunk of land.
+|-
+|ssettle
+|<nowiki><settlement_name></nowiki>
+|Create a new settlement.
+|-
+|sdecline
+|<nowiki></nowiki>
+|Decline all settlement invitations.
+|-
+|sdissolve
+|<nowiki>[settlement_name]</nowiki>
+|Dissolve the settlement.
+|-
+|sinvite
+|<nowiki>[settlement_name] <player_name></nowiki>
+|Send a settlement join invitation.
+|-
+|skick
+|<nowiki>[settlement_name] <member_name></nowiki>
+|Kick a member from the settlement.
+|-
+|slist
+|<nowiki>[settlement_name]</nowiki>
+|List settlement members.
+|-
+|settlementquit
+|<nowiki></nowiki>
+|Quit the settlement.
+|-
+|srename
+|<nowiki>[settlement_name] <new_name></nowiki>
+|Rename the settlement.
+|-
+|sresign
+|<nowiki>[settlement_name] <member_name></nowiki>
+|Resign from the owner position.
+|-
+|ssetrole
+|<nowiki><member_name> <role_name></nowiki>
+|Assign a role.
+|-
+|sstats
+|<nowiki>[settlement_name] [page]</nowiki>
+|Show settlement stats.
+|}
+
+==Building commands==
+{| width="90%" class="wikitable"
+|-
+!Command
+!Parameters
+!Description
+|-
+|barenatop
+|<nowiki><display_amount></nowiki>
+|Show arena top fighters.
+|-
+|baddresident
+|<nowiki><name></nowiki>
+|Add a resident to a home.
+|-
+|bremoveresident
+|<nowiki><name></nowiki>
+|Remove a resident from a home.
+|-
+|bremove
+|<nowiki></nowiki>
+|Remove a building from the chunk of land.
+|-
+|bset
+|<nowiki><building_name></nowiki>
+|Set a building on the chunk of land.
+|-
+|baddstorage
+|<nowiki></nowiki>
+|Add a storage area to the building.
+|-
+|bremovestorage
+|<nowiki></nowiki>
+|Remove a storage area from the building.
+|-
+|sspawn
+|<nowiki></nowiki>
+|Spawn in a town square.
+|-
+|bupgrade
+|<nowiki></nowiki>
+|Upgrade the building.
+|}
+
+==Faction commands==
+{| width="90%" class="wikitable"
+|-
+!Command
+!Parameters
+!Description
+|-
+|faccept
+|<nowiki>[faction_name]</nowiki>
+|Accept a faction join invitation.
+|-
+|fdeclinetally
+|<nowiki>[faction_name] [other_faction_name]</nowiki>
+|Decline an alliane.
+|-
+|facceptally
+|<nowiki>[faction_name] [other_faction_name]</nowiki>
+|Accept an alliane.
+|-
+|fremoveally
+|<nowiki>[faction_name] <other_faction_name></nowiki>
+|Break an alliane.
+|-
+|frequestally
+|<nowiki>[faction_name] <other_faction_name></nowiki>
+|Request an alliane.
+|-
+|fform
+|<nowiki><faction_name></nowiki>
+|Create a new faction.
+|-
+|fdeclareowner
+|<nowiki>[faction_name] <member_name></nowiki>
+|Declare someone as the new faction owner.
+|-
+|fdeclineall
+|<nowiki></nowiki>
+|Decline all faction join invitations.
+|-
+|fdisband
+|<nowiki>[faction_name or prefix]</nowiki>
+|Disband the faction.
+|-
+|finvite
+|<nowiki>[faction_name] <player_name></nowiki>
+|Send a faction join invitation.
+|-
+|fkick
+|<nowiki>[faction] <member_name></nowiki>
+|Kick a member from faction.
+|-
+|flist
+|<nowiki>[faction_name or prefix]</nowiki>
+|List faction memebers.
+|-
+|f
+|<nowiki><message></nowiki>
+|Send a faction chat message.
+|-
+|factionquit
+|<nowiki></nowiki>
+|Quit the faction.
+|-
+|frename
+|<nowiki>[faction_name] <new_name></nowiki>
+|Rename the faction.
+|-
+|fsetcolour1
+|<nowiki><colour name></nowiki>
+|Set factions primary colour.
+|-
+|fsetcolour2
+|<nowiki><colour name></nowiki>
+|Set factions secondary colour.
+|-
+|fsetrank
+|<nowiki>[faction_name] <member_name> <rank></nowiki>
+|Assign a rank.
+|-
+|fsetspawn
+|<nowiki>[faction_name]</nowiki>
+|Sets factions spawn point.
+|-
+|fspawn
+|<nowiki>[faction_name]</nowiki>
+|Teleport to the faction spawn point.
+|-
+|fstats
+|<nowiki>[faction_name] [page]</nowiki>
+|List faction stats.
+|}
+
+==Admin commands==
+{| width="90%" class="wikitable"
+|-
+!Command
+!Parameters
+!Description
+|-
+|adisable
+|<nowiki></nowiki>
+|Disable Saga admin mode.
+|-
+|aenable
+|<nowiki></nowiki>
+|Enable Saga admin mode.
+|-
+|a
+|<nowiki><message></nowiki>
+|Send an admin chat message.
+|-
+|anextdaytime
+|<nowiki></nowiki>
+|Force the next daytime.
+|-
+|agrrecharge
+|<nowiki>[player_name]</nowiki>
+|Recharge a guard rune.
+|-
+|asave
+|<nowiki></nowiki>
+|Saves Saga information.
+|-
+|asetattribute
+|<nowiki>[player_name] <attribute> <score></nowiki>
+|Set players attribute score.
+|-
+|asetlevel
+|<nowiki>[player_name] <level></nowiki>
+|Set players level.
+|-
+|asenableoption
+|<nowiki>[settlement_name] <option></nowiki>
+|Enable settlement option.
+|-
+|asdisableoption
+|<nowiki>[settlement_name] <option></nowiki>
+|Disable settlement option.
+|-
+|assetlevel
+|<nowiki>[settlement_name] <level></nowiki>
+|Set settlement level.
+|-
+|asetwallet
+|<nowiki><name> <amount></nowiki>
+|Set someones balance.
+|-
+|astatsother
+|<nowiki><player_name> [page] [-f]</nowiki>
+|Show other player stats. With -o flag offline players are also included.
+|-
+|awritecommands
+|<nowiki></nowiki>
+|Write all commands in MediaWiki format.
+|}
+
+==Special commands==
+{| width="90%" class="wikitable"
+|-
+!Command
+!Parameters
+!Description
+|-
+|b
+|<nowiki><message></nowiki>
+|Sends a message in the special chat.
+|}
+
+==Statistics commands==
+{| width="90%" class="wikitable"
+|-
+!Command
+!Parameters
+!Description
+|-
+|stabilities
+|<nowiki></nowiki>
+|Show ability statistics.
+|-
+|stattributes
+|<nowiki></nowiki>
+|Show attribute statistics.
+|-
+|stbuildings
+|<nowiki></nowiki>
+|Show building statistics.
+|-
+|stclaimed
+|<nowiki> [-a]</nowiki>
+|Show faction claim statistics. The -a flag shows individual factions.
+|-
+|stbalance
+|<nowiki></nowiki>
+|Show economy balance statistics.
+|-
+|stexp
+|<nowiki></nowiki>
+|Show experience statistics.
+|-
+|stgeneral
+|<nowiki></nowiki>
+|Show general statistics.
+|-
+|stflevelshist
+|<nowiki></nowiki>
+|Show faction level distribution histogram.
+|-
+|stlevelshist
+|<nowiki></nowiki>
+|Show level distribution histogram.
+|-
+|stslevelshist
+|<nowiki></nowiki>
+|Show settlement level distribution histogram.
+|-
+|stwallethist
+|<nowiki></nowiki>
+|Show wallet distribution histogram.
+|-
+|stxrayhist
+|<nowiki>[material]</nowiki>
+|Show x-ray distribution histogram.
+|-
+|streset
+|<nowiki></nowiki>
+|Reset and archive statistics.
+|-
+|stupdateplayers
+|<nowiki></nowiki>
+|Update all player statistics.
+|-
+|stwages
+|<nowiki> [-a]</nowiki>
+|Show wages statistics. The -a flag shows individual factions.
+|-
+|stxrayconfirm
+|<nowiki><player_name></nowiki>
+|Confirm x-ray usage.
+|-
+|stxraysusp
+|<nowiki></nowiki>
+|Show x-ray suspects.
 |}
