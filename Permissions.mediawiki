@@ -262,6 +262,12 @@
 !Permission
 !Effect
 |-
+|saga.special.bonus.exp.double
+|Double player experience.
+|-
+|saga.special.bonus.exp.triple
+|Triple player experience.
+|-
 |saga.user.wilderness.build
 |Build outside settlements.
 |}
