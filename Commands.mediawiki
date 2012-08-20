@@ -163,13 +163,13 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |<nowiki>[faction_name]</nowiki>
 |Accept a faction join invitation.
 |-
-|fdeclinetally
-|<nowiki>[faction_name] [other_faction_name]</nowiki>
-|Decline an alliane.
-|-
 |facceptally
 |<nowiki>[faction_name] [other_faction_name]</nowiki>
 |Accept an alliane.
+|-
+|fdeclinetally
+|<nowiki>[faction_name] [other_faction_name]</nowiki>
+|Decline an alliane.
 |-
 |fremoveally
 |<nowiki>[faction_name] <other_faction_name></nowiki>
@@ -178,6 +178,10 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |frequestally
 |<nowiki>[faction_name] <other_faction_name></nowiki>
 |Request an alliane.
+|-
+|f
+|<nowiki><message></nowiki>
+|Send a faction chat message.
 |-
 |fform
 |<nowiki><faction_name></nowiki>
@@ -207,10 +211,6 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |<nowiki>[faction_name or prefix]</nowiki>
 |List faction memebers.
 |-
-|f
-|<nowiki><message></nowiki>
-|Send a faction chat message.
-|-
 |factionquit
 |<nowiki></nowiki>
 |Quit the faction.
@@ -231,13 +231,13 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |<nowiki>[faction_name] <member_name> <rank></nowiki>
 |Assign a rank.
 |-
-|fsetspawn
-|<nowiki>[faction_name]</nowiki>
-|Sets factions spawn point.
-|-
 |fspawn
 |<nowiki>[faction_name]</nowiki>
 |Teleport to the faction spawn point.
+|-
+|fsetspawn
+|<nowiki>[faction_name]</nowiki>
+|Sets factions spawn point.
 |-
 |fstats
 |<nowiki>[faction_name] [page]</nowiki>
@@ -263,17 +263,9 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |<nowiki><message></nowiki>
 |Send an admin chat message.
 |-
-|anextdaytime
-|<nowiki></nowiki>
-|Force the next daytime.
-|-
 |agrrecharge
 |<nowiki>[player_name]</nowiki>
 |Recharge a guard rune.
-|-
-|asave
-|<nowiki></nowiki>
-|Saves Saga information.
 |-
 |asetattribute
 |<nowiki>[player_name] <attribute> <score></nowiki>
@@ -282,6 +274,18 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |asetlevel
 |<nowiki>[player_name] <level></nowiki>
 |Set players level.
+|-
+|asetwallet
+|<nowiki><name> <amount></nowiki>
+|Set someones balance.
+|-
+|astatsother
+|<nowiki><player_name> [page] [-f]</nowiki>
+|Show other player stats. With -o flag offline players are also included.
+|-
+|asave
+|<nowiki></nowiki>
+|Saves Saga information.
 |-
 |asenableoption
 |<nowiki>[settlement_name] <option></nowiki>
@@ -295,17 +299,17 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |<nowiki>[settlement_name] <level></nowiki>
 |Set settlement level.
 |-
-|asetwallet
-|<nowiki><name> <amount></nowiki>
-|Set someones balance.
-|-
-|astatsother
-|<nowiki><player_name> [page] [-f]</nowiki>
-|Show other player stats. With -o flag offline players are also included.
-|-
 |awritecommands
 |<nowiki></nowiki>
 |Write all commands in MediaWiki format.
+|-
+|awritepermissions
+|<nowiki></nowiki>
+|Write all permissions in MediaWiki format.
+|-
+|anextdaytime
+|<nowiki></nowiki>
+|Force the next daytime.
 |}
 
 ==Special commands==
