@@ -280,7 +280,7 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |Set someones balance.
 |-
 |astatsother
-|<nowiki><player_name> [page] [-f]</nowiki>
+|<nowiki><player_name> [page] [-o]</nowiki>
 |Show other player stats. With -o flag offline players are also included.
 |-
 |asave
