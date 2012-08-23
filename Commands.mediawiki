@@ -56,7 +56,7 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |Abandon the chunk of land. Delete the settlement if no land is left.
 |-
 |saccept
-|<nowiki><settlement_name></nowiki>
+|<nowiki>[settlement_name]</nowiki>
 |Accept a settlement join invitation.
 |-
 |sclaim
@@ -68,8 +68,8 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |Create a new settlement.
 |-
 |sdecline
-|<nowiki></nowiki>
-|Decline all settlement invitations.
+|<nowiki>[settlement_name]</nowiki>
+|Decline a settlement invitation.
 |-
 |sdissolve
 |<nowiki>[settlement_name]</nowiki>
@@ -96,7 +96,7 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |Rename the settlement.
 |-
 |sresign
-|<nowiki>[settlement_name] <member_name></nowiki>
+|<nowiki>[settlement_name] <new_owner_name></nowiki>
 |Resign from the owner position.
 |-
 |ssetrole
@@ -187,13 +187,9 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |<nowiki><faction_name></nowiki>
 |Create a new faction.
 |-
-|fdeclareowner
-|<nowiki>[faction_name] <member_name></nowiki>
-|Declare someone as the new faction owner.
-|-
-|fdeclineall
-|<nowiki></nowiki>
-|Decline all faction join invitations.
+|fdeclin
+|<nowiki>[faction_name]</nowiki>
+|Decline a faction join invitation.
 |-
 |fdisband
 |<nowiki>[faction_name or prefix]</nowiki>
@@ -218,6 +214,10 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |frename
 |<nowiki>[faction_name] <new_name></nowiki>
 |Rename the faction.
+|-
+|fresign
+|<nowiki>[faction_name] <new_owner_name></nowiki>
+|Resign from the owner position.
 |-
 |fsetcolour1
 |<nowiki><colour name></nowiki>
@@ -276,11 +276,11 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |Set players level.
 |-
 |asetwallet
-|<nowiki><name> <amount></nowiki>
-|Set someones balance.
+|<nowiki>[player_name] <amount></nowiki>
+|Set players balance.
 |-
 |astatsother
-|<nowiki><player_name> [page] [-o]</nowiki>
+|<nowiki>[-o] <player_name> [page]</nowiki>
 |Show other player stats. With -o flag offline players are also included.
 |-
 |asave
@@ -298,6 +298,10 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |assetlevel
 |<nowiki>[settlement_name] <level></nowiki>
 |Set settlement level.
+|-
+|awriteattributes
+|<nowiki></nowiki>
+|Write all attributes in MediaWiki format.
 |-
 |awritecommands
 |<nowiki></nowiki>
@@ -344,7 +348,7 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |Show building statistics.
 |-
 |stclaimed
-|<nowiki> [-a]</nowiki>
+|<nowiki>[-a] </nowiki>
 |Show faction claim statistics. The -a flag shows individual factions.
 |-
 |stbalance
@@ -388,7 +392,7 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |Update all player statistics.
 |-
 |stwages
-|<nowiki> [-a]</nowiki>
+|<nowiki>[-a] </nowiki>
 |Show wages statistics. The -a flag shows individual factions.
 |-
 |stxrayconfirm
