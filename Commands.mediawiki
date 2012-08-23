@@ -187,7 +187,7 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |<nowiki><faction_name></nowiki>
 |Create a new faction.
 |-
-|fdeclin
+|fdecline
 |<nowiki>[faction_name]</nowiki>
 |Decline a faction join invitation.
 |-
@@ -262,6 +262,10 @@ Angle brackets <nowiki><param></nowiki> represent required parameters and square
 |a
 |<nowiki><message></nowiki>
 |Send an admin chat message.
+|-
+|afsetlevel
+|<nowiki>[faction_name] <level></nowiki>
+|Set faction level.
 |-
 |agrrecharge
 |<nowiki>[player_name]</nowiki>
