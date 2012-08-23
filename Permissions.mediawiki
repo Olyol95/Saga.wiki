@@ -40,6 +40,9 @@
 |saga.admin.settlement.setlevel
 |assetlevel
 |-
+|saga.admin.wiki.writeattributes
+|awriteattributes
+|-
 |saga.admin.wiki.writecommands
 |awritecommands
 |-
@@ -151,11 +154,8 @@
 |saga.user.faction.create
 |fform
 |-
-|saga.user.faction.declareowner
-|fdeclareowner
-|-
 |saga.user.faction.decline
-|fdeclineall
+|fdeclin
 |-
 |saga.user.faction.delete
 |fdisband
@@ -174,6 +174,9 @@
 |-
 |saga.user.faction.rename
 |frename
+|-
+|saga.user.faction.resign
+|fresign
 |-
 |saga.user.faction.setcolour1
 |fsetcolour1
