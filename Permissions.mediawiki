@@ -13,6 +13,9 @@
 |saga.admin.chat
 |a
 |-
+|saga.admin.faction.setlevel
+|afsetlevel
+|-
 |saga.admin.player.guardrune
 |agrrecharge
 |-
@@ -155,7 +158,7 @@
 |fform
 |-
 |saga.user.faction.decline
-|fdeclin
+|fdecline
 |-
 |saga.user.faction.delete
 |fdisband
