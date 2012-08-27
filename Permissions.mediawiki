@@ -1,3 +1,7 @@
+If you are using GroupManager or PermissionsEx then simply add '''''saga.user.*''''' to default group and '''''saga.admin.*''''' to Moderator group.
+Add '''''saga.statistics.*''''' if you want the group to have access to experimental x-ray indicator. For advanced configuration see the permissions list below.
+
+
 ==Command permissions==
 {| width="70%" class="wikitable"
 |-
