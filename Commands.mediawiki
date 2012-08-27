@@ -1,5 +1,8 @@
 Angle brackets <nowiki><param></nowiki> represent required parameters and square brackets <nowiki>[param]</nowiki> represent optional parameters. Certain commands accept flags, which consist of a - sign and a letter. Commands can be applied to other settlements and factions by having settlement_name or faction_name as an optional first parameter. Editing other settlements and factions is only possible when the player has administration mode enabled.
 
+Help commands '''''/phelp''''', '''''/shelp''''', '''''/fhelp''''' and '''''/ehelp''''' should provide a list of all necessary user commands and explanations. Admin mode gives full permissions for other factions and settlements and it can be toggled with '''''/aenable''''' and '''''/adisable'''''. Detailed list of all commands can be found below.
+
+
 ==Help commands==
 {| width="90%" class="wikitable"
 |-
