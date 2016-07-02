@@ -1,0 +1,185 @@
+Settlements allow you to protect land within the world from other players. A settlement consists of one or more players, as well as one or more claimed 'chunks' of land. Only players who are part of a settlement may build in it, and where certain players can build inside each settlement can be further controlled through the use of houses and [[#Assigning Player Roles|settlement roles]]. Settlements can consist of simply empty claims, however it is also possible to assign a [[#Buildings|building]] to each claim, which can be used to generate resources, provide jobs and even faction ranks along with some other passive bonuses. Factions wage war over influence with each settlement, and as such it is settlements that also determine the strength of each faction, as well as the shape of the combat between them.
+
+==Creating A Settlement==
+Land is divided into two categories: claimed and unclaimed. Claimed land has already been staked as part of a settlement and as such only players who are members of that settlement may build upon it ''(subject to their rank and the presence of housing)''. Unclaimed land on the other hand is free for anyone to build on, or to claim. Upon entering unclaimed territory you will be notified with the message ''Entered Wilderness''.
+
+To create a settlement, first find an area of unclaimed land which you feel would be suitable for your new adventure. It is important to note that '''settlements cannot be created, nor land claimed, in areas directly adjacent to another settlement's claims''' -- so make sure to spread out away from any other settlements nearby!
+
+Once you have found a suitable unclaimed area, decide upon a suitable name for your settlement ''(this can be changed later at a price)'' and issue the following command:
+
+<code>/ssettle <settlement_name></code>
+
+'''note: If you wish to have a space in your settlement name then you must replace it with an underscore ( _ ) as in the command above.'''
+
+If successful, you will be notified with the message '''Founded <Settlement Name>''' as well as a highlight on the floor to show you the area that you have just claimed.
+
+==Expanding Your Settlement==
+Land is claimed on 16x16 "chunks" to reflect the way in which the Minecraft world is divided. Each claim added to the settlement uses up a single [[#Claim Points|claim point]]. A settlement can consist of multiple claims all connected together. Note that only the areas of the map which have been claimed as part of your settlement will be protected from outsiders, so make sure to claim as much as you can! (see [[#Buying More Claim Points|claim points]] for more details on what happens if you can't claim any more).
+
+To claim another piece of land for your settlement, first make sure that you have a settlement created as per the instructions above. The following things are required in order for a piece of land to be claimed successfully:
+* The land that you wish to claim '''is not''' currently claimed by another settlement.
+* The land that you wish to claim '''is not''' directly adjacent to a settlement that is not yours.
+* The land that you wish to claim '''is''' directly adjacent to a piece of land that you have already claimed. ''(note: in special cases it is possible for an admin to claim land for you that is not adjacent to your settlement.)''
+* The settlement has enough [[#Claim Points|claim points]] to make another claim.
+* The player claiming the land is either a lord, or the owner of the settlement. (see [[#Assigning Player Roles|settlement roles]] for more information)
+
+If you have satisfied all the conditions above, then you can go ahead and run the following command whilst standing in the area that you wish to claim:
+
+<code>/sclaim</code>
+
+If successful, you will be notified with the message '''Claimed Chunk''' as well as a highlight on the floor to show you the area that you have just claimed. This process may be repeated as many times as you wish by moving to new unclaimed areas and running the above command, so long as you still satisfy all of the conditions above.
+
+To see the border of the area that you have just claimed again (in case you missed it), you can issue the command:
+
+<code>/sborder</code>
+
+'''Note that only admins may perform this in the wilderness.'''
+
+To check the overall shape of your settlement, you can use the [[#The Settlement Map|map]].
+
+==Player Management==
+
+===Adding Players===
+Settlements can have more than one member at a time (in fact, if you want to grow big then it is a requirement!). Adding another player to the settlement '''will allow them to build in the settlement''', so make sure that you are able to trust them! You can control the areas that the player can build within using a combination of [[#Assigning Player Roles|roles]] and [[#Buildings|buildings]].
+
+A player can only be in one settlement at a time, and so choosing the right settlement for you (from the invitee's perspective) is also something to consider!
+
+Players cannot be forced to join a settlement, instead a system of invitations is used. Note that you can receive invites from multiple settlements at once, so make sure to accept the correct one!
+
+To invite a player to join your settlement, use the command:
+
+<code>/sinvite <player_name></code>
+
+To accept an invitation (and hence join a settlement), use the command:
+
+<code>/saccept [settlement_name]</code>
+
+If you do not want to join a settlement, but they have invited you to it anyway, you can use the following command to decline their invitation:
+
+<code>/sdecline [settlement_name]</code>
+
+It's that easy!
+
+Notes on invitations:
+* If you decide to omit the name of the settlement that you wish to accept/decline the invitation from, you shall accept/decline the last invitation that you received.
+* Upon accepting an invitation, all other open invitations will be declined.
+* Settlement invitations will never expire, the only way to remove them is to decline them.
+
+===Removing Players===
+Is there a troublesome player in your settlement causing chaos, or perhaps an inactive player who's dragging you down? Well don't worry, because whatever your reason for removing a player, the process is simple.
+
+To remove a player from your settlement (forcefully) simply issue the command:
+
+<code>/skick <player_name></code>
+
+Please note that this command is only available to the owner of the settlement, as well as anyone with the role of lord (see [[#Assigning Player Roles|settlement roles]] for more information).
+
+The offending player will then be removed from the settlement, stripped of any [[#Assigning Player Roles|roles]] which they had earned (including any bonuses that it may have provided) and will no longer be able to build in any area claimed by the settlement.
+
+===Leaving a settlement===
+If you wish to leave a settlement peacefully (rather than getting [[#Removing Players|kicked]]), you may choose to quit from the settlement at any time.
+
+To leave a settlement, simply issue the command:
+
+<code>/settlementquit</code>
+
+It is important to note that upon leaving a settlement, you will lose the following privileges:
+* Any [[#Assigning Player Roles|roles]] that you may have earned within the settlement will be removed.
+* Any attribute bonuses provided by those roles will be lost.
+* You will no longer be able to build anywhere within the settlement (even if a house is designated to you).
+
+===Assigning Player Roles===
+Players may have at most one role within the settlement. Different roles give players different bonuses, as well as enabling your settlement to produce resources (see the buildings section for more information on this).
+
+To give a player a role, the player must first have been invited to the settlement, and have accepted the invitation. If this is the case, then either the owner, or a lord of the settlement, may issue the command:
+
+<code>/ssetrole <player> <role></code>
+
+For more information on the roles available, see the settlement roles page.
+
+==Buildings==
+Settlements can use buildings for a variety of purposes, including but not limited to:
+* Generating resources.
+* Making certain faction ranks available.
+* Keeping monsters away.
+* Enabling teleportation to the town.
+* Controlling where certain players can build.
+
+Buildings placed in a settlement will occupy an entire claim (for more information on claims, see [[#Expanding Your Settlement|expanding your settlement]]). 
+
+===Placing A Building===
+To place a building in your settlement, you must first ensure that your settlement meets a number of requirements:
+
+* The settlement has enough [[#Build Points|build points]] to place the building.
+* The settlement meets all of the requirements for that particular building.
+
+To see the requirements for a particular building, either visit the buildings page, or issue the command:
+
+<code>/sstats 2</code>
+
+If the requirements for the building are met, then simply stand in an empty chunk of claimed land and issue the command:
+
+<code>/bset <building></code>
+
+Doing this will consume the number of [[#Build Points|building points]] required by that particular type of building.
+
+For more information on the types of buildings available, please see the buildings page.
+
+===Removing A Building===
+To remove a building from your settlement, stand in the building and issue the command:
+
+<code>/bremove</code>
+
+If the building is removed successfully, your settlement will be refunded the [[#Build Points|build points]] that it took to place that building.
+
+==Settlement Points==
+Settlements use two different types of points to govern what can and can't be done in a settlement, and to control their growth and size. The two types of points are 'claim points' and 'building points'.
+
+===Claim Points===
+Claim points are used to claim more land for your settlement (see [[#Expanding Your Settlement|expanding your settlement]]). Each claim that you make will cost you a claim point, and the total number of claim points available is limited by certain constraints.
+
+====Claim Point Constraints====
+
+====Buying More Claim Points====
+It is very common for a settlement to run out of claim points, and it is also very common for you to still wish to expand your settlement. If this is the case, it may well be possible for you to expand your settlement -- at a price. First you should run the command:
+
+<code>/sstats</code>
+
+To ensure that your settlement meets the requirements to be able to purchase another claim (see [[#Claim Point Constraints|claim point constraints]] for more information). If it does then you next need to '''ensure that you have deposited the required amount to purchase the claim into the [[#The Settlement Bank|settlement bank]]'''.
+
+Claim prices start at 5000 and increase slowly depending on how many you have purchased in the past (see claim pricing for more in depth details).
+
+Once you have confirmed that you meet the above criteria, issue the following command to purchase more claim points:
+
+<code>/sbuyclaims [number of claims]</code>
+
+If successful, you should be notified with the message '''Purchased X Claims for Y'''. You can now go ahead and claim more land as per expanding your settlement.
+
+===Build Points===
+
+====Build Point Constraints====
+
+====Buying More Build Points====
+
+==Faction Control==
+
+==The Settlement Bank==
+The settlement bank is a handy tool for sharing money between certain players in your settlement (see settlement roles for more information on who can access the settlement bank), as well as being the store for all funds used in settlement related activities such as claiming land.
+
+To deposit money from your wallet into your settlement bank, use the following command:
+
+<code>/sdeposit <amount></code>
+
+To withdraw money from your settlement account into your wallet, use the following command:
+
+<code>/swithdraw <amount></code>
+
+To see how much money your settlement bank contains, use:
+
+<code>/sstats</code>
+
+==The Settlement Map==
+
+==Viewing Important Settlement Information==
+
+==Other Settlement Trivia==
