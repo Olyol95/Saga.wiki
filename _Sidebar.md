@@ -2,7 +2,7 @@
 * Getting Started
 
 ### Player Information
-* Settlements
+* [[Settlements|Settlements]]
   * Creating A Settlement
   * Expanding Your Settlement
   * Adding Players
