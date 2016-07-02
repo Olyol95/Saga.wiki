@@ -17,7 +17,7 @@
 * Attributes
 
 ### Admin Information
-* Commands
-* Permissions
+* [[Commands|commands]]
+* [[Permissions|permissions]]
 * Installation
 * Configuration
