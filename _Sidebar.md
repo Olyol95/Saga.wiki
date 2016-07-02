@@ -11,7 +11,7 @@
   * [[Buildings|Settlements#Buildings]]
   * [[Claim Points|Settlements#Claim_Points]]
   * [[Build Points|Settlements#Build_Points]]
-  * [[Faction Control||Settlements#Faction_Control]]
+  * [[Faction Control||Settlements#Settlements#Faction_Control]]
 * Factions
 * Abilities
 * Attributes
